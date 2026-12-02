@@ -1,0 +1,54 @@
+{
+  "sha256": "00b2a8f288eede7cc955134025e8df97f6e2fc8b8f1ab9365eaf0e466925e4df",
+  "size": 44391336,
+  "names": {
+    "0": [
+      "Font © Copyright 2022 TerryWang.All rights reserved."
+    ],
+    "1": [
+      "Huiwen-MinchoGBK",
+      "汇文明朝体GBK"
+    ],
+    "2": [
+      "Regular"
+    ],
+    "4": [
+      "Huiwen-MinchoGBK",
+      "汇文明朝体GBK"
+    ],
+    "5": [
+      "V 1.001;本字体文件开源且免费商用,禁止第三方在任何平台以任何方式用此字体牟利。如果您用付费方式获得了此字体文件,请找卖家退款"
+    ],
+    "6": [
+      "Huiwen-MinchoGBK-Regular"
+    ],
+    "8": [],
+    "9": [],
+    "13": [],
+    "14": []
+  },
+  "unicode_codepoints": 24356,
+  "fsType": 0,
+  "font_revision": 1.001007080078125,
+  "units_per_em": 1000,
+  "tables": [
+    "GlyphOrder",
+    "head",
+    "hhea",
+    "maxp",
+    "OS/2",
+    "hmtx",
+    "cmap",
+    "loca",
+    "glyf",
+    "name",
+    "post",
+    "gasp",
+    "BASE",
+    "GDEF",
+    "GPOS",
+    "GSUB",
+    "vhea",
+    "vmtx"
+  ]
+}
